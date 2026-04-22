@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Pro</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+
+<div class="app">
+  <h1>🌤️ Weather</h1>
+
+  <div class="search">
+    <input type="text" id="cityInput" placeholder="Search city...">
+    <button onclick="getWeatherByCity()">Search</button>
+    <button onclick="getLocationWeather()">📍</button>
+    <button onclick="saveCity()">⭐</button>
+  </div>
+
+  <div id="favorites"></div>
+
+  <div id="currentWeather"></div>
+  <div id="hourly"></div>
+  <div id="forecast"></div>
+  <div id="map"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

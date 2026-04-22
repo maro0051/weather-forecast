@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(to bottom, #4facfe, #00c6ff);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Background effects */
+.rain {
+  background: linear-gradient(to bottom, #2c3e50, #4ca1af);
+}
+
+.snow {
+  background: linear-gradient(to bottom, #83a4d4, #b6fbff);
+}
+
+.app {
+  backdrop-filter: blur(20px);
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 25px;
+  width: 340px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.search {
+  display: flex;
+  gap: 5px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 8px;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  cursor: pointer;
+}
+
+#currentWeather {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.temp {
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.hourly-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.hour {
+  min-width: 60px;
+  background: rgba(255,255,255,0.2);
+  padding: 8px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.day {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+#favorites button {
+  margin: 5px;
+}
+
+#map {
+  height: 200px;
+  margin-top: 15px;
+  border-radius: 15px;
+}
